@@ -1,0 +1,18 @@
+{
+  "short_name": "Cronômetro",
+  "name": "Cronômetro Intervalado 30s/10s",
+  "description": "Aplicativo de cronômetro intervalado com avisos sonoros e de voz.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3103/3103328.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
